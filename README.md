@@ -4,6 +4,8 @@ Evidence Research Agent 是 EvidenceLab 之上的受控研究编排层。它通�
 调用 EvidenceLab，按受限计划执行、校验并按需重新规划，并记录可复现的
 运行 Trace。
 
+[直接开始双服务联调](#第一次联调)
+
 ## 研究流程
 
 以“对比两个时期的指标并保存结论”为例，先从[本地知识库](https://github.com/Dor1ng/evidence-lab)取得带引用的回答，再提取数值、校验单位并调用计算工具，最后将原文和算式写入笔记。计划最多 6 步，证据不足时可重规划一次，不能临时增加写入操作。
@@ -35,34 +37,67 @@ Evidence Research Agent 是 EvidenceLab 之上的受控研究编排层。它通�
 
 历史实现边界见 [Agent v0 契约](docs/agent-v0-contract.md)。
 
-## 本地运行
+## 第一次联调
+
+准备 Windows PowerShell、Git、Python 3.11 和 DeepSeek API 密钥。两个服务各用一个虚拟环境和一份 `.env`。请勿提交密钥。生成计划和回答会调用在线模型，可能产生费用，请用示例资料。
+
+### 终端 A · 准备 EvidenceLab
+
+已安装 [EvidenceLab](https://github.com/Dor1ng/evidence-lab) 时，先停止旧服务，在其根目录直接从配置密钥开始。
 
 ```powershell
-# 在仓库根目录执行
+git clone https://github.com/Dor1ng/evidence-lab.git
+cd evidence-lab
 python -m venv venv
-./venv/Scripts/python.exe -m pip install -r requirements.txt
+.\venv\Scripts\python.exe -m pip install -r requirements.txt
 if (!(Test-Path .env)) { Copy-Item .env.example .env }
-.\venv\Scripts\python.exe -m uvicorn app.main:app --port 8001 --reload
 ```
 
-健康检查：
+在 EvidenceLab 的 `.env` 中填写 `EVIDENCELAB_LLM_API_KEY`。第一份文件用于可追溯性问答和四工具验收，第二份包含默认 Demo 要比较的两组评测结果。首次导入需要下载嵌入模型。
 
-```text
-GET http://127.0.0.1:8001/api/v1/health
+```powershell
+.\venv\Scripts\python.exe -m app.cli ingest .\data\corpus\demo.md
+.\venv\Scripts\python.exe -m app.cli ingest .\evals\reports\week6-context-k-and-default-strategy.md
+.\venv\Scripts\python.exe -m app.cli retrieve "context_k=3 context_k=5"
+.\venv\Scripts\python.exe -m uvicorn app.main:app --port 8000
 ```
 
-EvidenceLab 默认运行在 `http://127.0.0.1:8000`。如果两个服务同时启动，
-Agent 建议使用 `8001` 端口。
+确认检索输出包含评测报告，打开 [EvidenceLab 健康检查](http://127.0.0.1:8000/api/v1/health) 确认返回 JSON。保持终端 A 运行。
 
-真实运行前，`.env` 至少需要：
+### 终端 B · 配置 Agent
 
-```text
-AGENT_EVIDENCE_BASE_URL=http://127.0.0.1:8000
-AGENT_LLM_API_KEY=...
-AGENT_MODEL=deepseek-chat
+在两个仓库共同的父目录打开第二个终端。已有源码时进入 Agent 根目录，从创建虚拟环境开始。
+
+```powershell
+git clone https://github.com/Dor1ng/evidence-research-agent.git
+cd evidence-research-agent
+python -m venv venv
+.\venv\Scripts\python.exe -m pip install -r requirements.txt
+if (!(Test-Path .env)) { Copy-Item .env.example .env }
 ```
 
-EvidenceLab 必须已经启动并包含可检索的 collection。
+在 Agent 的 `.env` 中填写 `AGENT_LLM_API_KEY`，确认 `AGENT_EVIDENCE_BASE_URL=http://127.0.0.1:8000` 和 `AGENT_MODEL=deepseek-chat`。保存后运行以下命令，保持终端 B 开启。
+
+```powershell
+.\venv\Scripts\python.exe -m uvicorn app.main:app --port 8001
+```
+
+### 终端 C · 第一次研究
+
+在 Agent 仓库根目录另开 PowerShell。Agent 提供 API，访问根路径返回 404 属于正常情况。
+
+```powershell
+Invoke-RestMethod http://127.0.0.1:8001/api/v1/health
+.\venv\Scripts\python.exe .\demo_agent.py --show-trace
+```
+
+脚本先打印研究结果，再打印执行记录。以下为成功结果的字段节选示意，每次运行的 ID 和模型输出会变化。
+
+```json
+{"run_id":"run_9f921a255a35","status":"completed"}
+```
+
+可对照[原始报告](https://github.com/Dor1ng/evidence-lab/blob/main/evals/reports/week6-context-k-and-default-strategy.md)核验引用。两组严格通过数均值分别为 32.67 和 33.00，报告推荐 context_k=5。若证据不足，先检查两份文件是否导入同一个 `default` 知识库。连接失败时分别检查 8000 和 8001，鉴权失败时核对两份密钥并重启对应服务。结束时在 A、B 按 Ctrl+C。
 
 ## Agent API
 
@@ -96,7 +131,7 @@ data/runtime/runs/{run_id}.json
 
 ## Demo
 
-启动 Agent 后执行：
+完成上方双服务配置后，在终端 C 执行：
 
 ```powershell
 .\venv\Scripts\python.exe .\demo_agent.py --show-trace
@@ -119,7 +154,7 @@ data/runtime/runs/{run_id}.json
   --collection default
 ```
 
-脚本要求 EvidenceLab 已启动，并依次执行：
+脚本要求 EvidenceLab 已启动且已导入 demo.md，并依次执行：
 
 ```text
 rag_search -> rag_answer -> calculator -> save_note
