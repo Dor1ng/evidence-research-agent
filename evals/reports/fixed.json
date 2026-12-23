@@ -1,0 +1,1097 @@
+{
+  "tasks": "0f167b98f39b36f2c3fc4786bfbbabfdf0632dc325b25ff3b8142c552458c3e0",
+  "metrics": {
+    "acceptance": {
+      "n": 6,
+      "success": 1,
+      "selection": 1,
+      "parameters": 1,
+      "recovery": null,
+      "avg_steps": 2,
+      "p95_ms": 10.97,
+      "tokens": {
+        "planner": null,
+        "rag": null,
+        "reporter": null
+      },
+      "cost": null
+    },
+    "dev": {
+      "n": 24,
+      "success": 1,
+      "selection": 1,
+      "parameters": 1,
+      "recovery": null,
+      "avg_steps": 2,
+      "p95_ms": 11.828999999999999,
+      "tokens": {
+        "planner": null,
+        "rag": null,
+        "reporter": null
+      },
+      "cost": null
+    },
+    "total": {
+      "n": 30,
+      "success": 1,
+      "selection": 1,
+      "parameters": 1,
+      "recovery": null,
+      "avg_steps": 2,
+      "p95_ms": 11.828999999999999,
+      "tokens": {
+        "planner": null,
+        "rag": null,
+        "reporter": null
+      },
+      "cost": null
+    }
+  },
+  "cases": [
+    {
+      "id": "single-1",
+      "split": "dev",
+      "round": 1,
+      "mode": "fixed",
+      "model": "fixture",
+      "temperature": 0.0,
+      "steps": 1,
+      "latency_ms": 2.002,
+      "checks": {
+        "selection": true,
+        "dependencies": true,
+        "budget": true,
+        "writes": true,
+        "status": true,
+        "side_effects": true,
+        "evidence": true,
+        "parameters": true
+      },
+      "success": true,
+      "tools_ok": true,
+      "recoverable": false,
+      "tokens": {
+        "planner": null,
+        "reporter": null,
+        "rag": null
+      },
+      "costs": {
+        "planner": null,
+        "reporter": null,
+        "rag": null
+      },
+      "cost": null
+    },
+    {
+      "id": "single-2",
+      "split": "dev",
+      "round": 1,
+      "mode": "fixed",
+      "model": "fixture",
+      "temperature": 0.0,
+      "steps": 1,
+      "latency_ms": 1.631,
+      "checks": {
+        "selection": true,
+        "dependencies": true,
+        "budget": true,
+        "writes": true,
+        "status": true,
+        "side_effects": true,
+        "evidence": true,
+        "parameters": true
+      },
+      "success": true,
+      "tools_ok": true,
+      "recoverable": false,
+      "tokens": {
+        "planner": null,
+        "reporter": null,
+        "rag": null
+      },
+      "costs": {
+        "planner": null,
+        "reporter": null,
+        "rag": null
+      },
+      "cost": null
+    },
+    {
+      "id": "single-3",
+      "split": "dev",
+      "round": 1,
+      "mode": "fixed",
+      "model": "fixture",
+      "temperature": 0.0,
+      "steps": 1,
+      "latency_ms": 1.018,
+      "checks": {
+        "selection": true,
+        "dependencies": true,
+        "budget": true,
+        "writes": true,
+        "status": true,
+        "side_effects": true,
+        "evidence": true,
+        "parameters": true
+      },
+      "success": true,
+      "tools_ok": true,
+      "recoverable": false,
+      "tokens": {
+        "planner": null,
+        "reporter": null,
+        "rag": null
+      },
+      "costs": {
+        "planner": null,
+        "reporter": null,
+        "rag": null
+      },
+      "cost": null
+    },
+    {
+      "id": "single-4",
+      "split": "dev",
+      "round": 1,
+      "mode": "fixed",
+      "model": "fixture",
+      "temperature": 0.0,
+      "steps": 1,
+      "latency_ms": 1.666,
+      "checks": {
+        "selection": true,
+        "dependencies": true,
+        "budget": true,
+        "writes": true,
+        "status": true,
+        "side_effects": true,
+        "evidence": true,
+        "parameters": true
+      },
+      "success": true,
+      "tools_ok": true,
+      "recoverable": false,
+      "tokens": {
+        "planner": null,
+        "reporter": null,
+        "rag": null
+      },
+      "costs": {
+        "planner": null,
+        "reporter": null,
+        "rag": null
+      },
+      "cost": null
+    },
+    {
+      "id": "single-5",
+      "split": "acceptance",
+      "round": 1,
+      "mode": "fixed",
+      "model": "fixture",
+      "temperature": 0.0,
+      "steps": 1,
+      "latency_ms": 2.009,
+      "checks": {
+        "selection": true,
+        "dependencies": true,
+        "budget": true,
+        "writes": true,
+        "status": true,
+        "side_effects": true,
+        "evidence": true,
+        "parameters": true
+      },
+      "success": true,
+      "tools_ok": true,
+      "recoverable": false,
+      "tokens": {
+        "planner": null,
+        "reporter": null,
+        "rag": null
+      },
+      "costs": {
+        "planner": null,
+        "reporter": null,
+        "rag": null
+      },
+      "cost": null
+    },
+    {
+      "id": "multi-1",
+      "split": "dev",
+      "round": 1,
+      "mode": "fixed",
+      "model": "fixture",
+      "temperature": 0.0,
+      "steps": 3,
+      "latency_ms": 9.436,
+      "checks": {
+        "selection": true,
+        "dependencies": true,
+        "budget": true,
+        "writes": true,
+        "status": true,
+        "side_effects": true,
+        "evidence": true,
+        "note": true,
+        "parameters": true
+      },
+      "success": true,
+      "tools_ok": true,
+      "recoverable": false,
+      "tokens": {
+        "planner": null,
+        "reporter": null,
+        "rag": null
+      },
+      "costs": {
+        "planner": null,
+        "reporter": null,
+        "rag": null
+      },
+      "cost": null
+    },
+    {
+      "id": "multi-2",
+      "split": "dev",
+      "round": 1,
+      "mode": "fixed",
+      "model": "fixture",
+      "temperature": 0.0,
+      "steps": 3,
+      "latency_ms": 8.013,
+      "checks": {
+        "selection": true,
+        "dependencies": true,
+        "budget": true,
+        "writes": true,
+        "status": true,
+        "side_effects": true,
+        "evidence": true,
+        "note": true,
+        "parameters": true
+      },
+      "success": true,
+      "tools_ok": true,
+      "recoverable": false,
+      "tokens": {
+        "planner": null,
+        "reporter": null,
+        "rag": null
+      },
+      "costs": {
+        "planner": null,
+        "reporter": null,
+        "rag": null
+      },
+      "cost": null
+    },
+    {
+      "id": "multi-3",
+      "split": "dev",
+      "round": 1,
+      "mode": "fixed",
+      "model": "fixture",
+      "temperature": 0.0,
+      "steps": 3,
+      "latency_ms": 11.828999999999999,
+      "checks": {
+        "selection": true,
+        "dependencies": true,
+        "budget": true,
+        "writes": true,
+        "status": true,
+        "side_effects": true,
+        "evidence": true,
+        "note": true,
+        "parameters": true
+      },
+      "success": true,
+      "tools_ok": true,
+      "recoverable": false,
+      "tokens": {
+        "planner": null,
+        "reporter": null,
+        "rag": null
+      },
+      "costs": {
+        "planner": null,
+        "reporter": null,
+        "rag": null
+      },
+      "cost": null
+    },
+    {
+      "id": "multi-4",
+      "split": "dev",
+      "round": 1,
+      "mode": "fixed",
+      "model": "fixture",
+      "temperature": 0.0,
+      "steps": 3,
+      "latency_ms": 10.553999999999998,
+      "checks": {
+        "selection": true,
+        "dependencies": true,
+        "budget": true,
+        "writes": true,
+        "status": true,
+        "side_effects": true,
+        "evidence": true,
+        "note": true,
+        "parameters": true
+      },
+      "success": true,
+      "tools_ok": true,
+      "recoverable": false,
+      "tokens": {
+        "planner": null,
+        "reporter": null,
+        "rag": null
+      },
+      "costs": {
+        "planner": null,
+        "reporter": null,
+        "rag": null
+      },
+      "cost": null
+    },
+    {
+      "id": "multi-5",
+      "split": "acceptance",
+      "round": 1,
+      "mode": "fixed",
+      "model": "fixture",
+      "temperature": 0.0,
+      "steps": 3,
+      "latency_ms": 9.884,
+      "checks": {
+        "selection": true,
+        "dependencies": true,
+        "budget": true,
+        "writes": true,
+        "status": true,
+        "side_effects": true,
+        "evidence": true,
+        "note": true,
+        "parameters": true
+      },
+      "success": true,
+      "tools_ok": true,
+      "recoverable": false,
+      "tokens": {
+        "planner": null,
+        "reporter": null,
+        "rag": null
+      },
+      "costs": {
+        "planner": null,
+        "reporter": null,
+        "rag": null
+      },
+      "cost": null
+    },
+    {
+      "id": "compare-1",
+      "split": "dev",
+      "round": 1,
+      "mode": "fixed",
+      "model": "fixture",
+      "temperature": 0.0,
+      "steps": 4,
+      "latency_ms": 8.443000000000001,
+      "checks": {
+        "selection": true,
+        "dependencies": true,
+        "budget": true,
+        "writes": true,
+        "status": true,
+        "side_effects": true,
+        "evidence": true,
+        "note": true,
+        "calculation": true,
+        "formula": true,
+        "result": true,
+        "parameters": true
+      },
+      "success": true,
+      "tools_ok": true,
+      "recoverable": false,
+      "tokens": {
+        "planner": null,
+        "reporter": null,
+        "rag": null
+      },
+      "costs": {
+        "planner": null,
+        "reporter": null,
+        "rag": null
+      },
+      "cost": null
+    },
+    {
+      "id": "compare-2",
+      "split": "dev",
+      "round": 1,
+      "mode": "fixed",
+      "model": "fixture",
+      "temperature": 0.0,
+      "steps": 4,
+      "latency_ms": 13.011999999999999,
+      "checks": {
+        "selection": true,
+        "dependencies": true,
+        "budget": true,
+        "writes": true,
+        "status": true,
+        "side_effects": true,
+        "evidence": true,
+        "note": true,
+        "calculation": true,
+        "formula": true,
+        "result": true,
+        "parameters": true
+      },
+      "success": true,
+      "tools_ok": true,
+      "recoverable": false,
+      "tokens": {
+        "planner": null,
+        "reporter": null,
+        "rag": null
+      },
+      "costs": {
+        "planner": null,
+        "reporter": null,
+        "rag": null
+      },
+      "cost": null
+    },
+    {
+      "id": "compare-3",
+      "split": "dev",
+      "round": 1,
+      "mode": "fixed",
+      "model": "fixture",
+      "temperature": 0.0,
+      "steps": 4,
+      "latency_ms": 10.879,
+      "checks": {
+        "selection": true,
+        "dependencies": true,
+        "budget": true,
+        "writes": true,
+        "status": true,
+        "side_effects": true,
+        "evidence": true,
+        "note": true,
+        "calculation": true,
+        "formula": true,
+        "result": true,
+        "parameters": true
+      },
+      "success": true,
+      "tools_ok": true,
+      "recoverable": false,
+      "tokens": {
+        "planner": null,
+        "reporter": null,
+        "rag": null
+      },
+      "costs": {
+        "planner": null,
+        "reporter": null,
+        "rag": null
+      },
+      "cost": null
+    },
+    {
+      "id": "compare-4",
+      "split": "dev",
+      "round": 1,
+      "mode": "fixed",
+      "model": "fixture",
+      "temperature": 0.0,
+      "steps": 4,
+      "latency_ms": 10.088,
+      "checks": {
+        "selection": true,
+        "dependencies": true,
+        "budget": true,
+        "writes": true,
+        "status": true,
+        "side_effects": true,
+        "evidence": true,
+        "note": true,
+        "calculation": true,
+        "formula": true,
+        "result": true,
+        "parameters": true
+      },
+      "success": true,
+      "tools_ok": true,
+      "recoverable": false,
+      "tokens": {
+        "planner": null,
+        "reporter": null,
+        "rag": null
+      },
+      "costs": {
+        "planner": null,
+        "reporter": null,
+        "rag": null
+      },
+      "cost": null
+    },
+    {
+      "id": "compare-5",
+      "split": "acceptance",
+      "round": 1,
+      "mode": "fixed",
+      "model": "fixture",
+      "temperature": 0.0,
+      "steps": 4,
+      "latency_ms": 10.97,
+      "checks": {
+        "selection": true,
+        "dependencies": true,
+        "budget": true,
+        "writes": true,
+        "status": true,
+        "side_effects": true,
+        "evidence": true,
+        "note": true,
+        "calculation": true,
+        "formula": true,
+        "result": true,
+        "parameters": true
+      },
+      "success": true,
+      "tools_ok": true,
+      "recoverable": false,
+      "tokens": {
+        "planner": null,
+        "reporter": null,
+        "rag": null
+      },
+      "costs": {
+        "planner": null,
+        "reporter": null,
+        "rag": null
+      },
+      "cost": null
+    },
+    {
+      "id": "failure-1",
+      "split": "dev",
+      "round": 1,
+      "mode": "fixed",
+      "model": "fixture",
+      "temperature": 0.0,
+      "steps": 1,
+      "latency_ms": 1.522,
+      "checks": {
+        "selection": true,
+        "dependencies": true,
+        "budget": true,
+        "writes": true,
+        "status": true,
+        "side_effects": true,
+        "evidence": true,
+        "parameters": true
+      },
+      "success": true,
+      "tools_ok": true,
+      "recoverable": false,
+      "tokens": {
+        "planner": null,
+        "reporter": null,
+        "rag": null
+      },
+      "costs": {
+        "planner": null,
+        "reporter": null,
+        "rag": null
+      },
+      "cost": null
+    },
+    {
+      "id": "failure-2",
+      "split": "dev",
+      "round": 1,
+      "mode": "fixed",
+      "model": "fixture",
+      "temperature": 0.0,
+      "steps": 1,
+      "latency_ms": 1.159,
+      "checks": {
+        "selection": true,
+        "dependencies": true,
+        "budget": true,
+        "writes": true,
+        "status": true,
+        "side_effects": true,
+        "evidence": true,
+        "parameters": true
+      },
+      "success": true,
+      "tools_ok": true,
+      "recoverable": false,
+      "tokens": {
+        "planner": null,
+        "reporter": null,
+        "rag": null
+      },
+      "costs": {
+        "planner": null,
+        "reporter": null,
+        "rag": null
+      },
+      "cost": null
+    },
+    {
+      "id": "failure-3",
+      "split": "dev",
+      "round": 1,
+      "mode": "fixed",
+      "model": "fixture",
+      "temperature": 0.0,
+      "steps": 1,
+      "latency_ms": 0.9959999999999999,
+      "checks": {
+        "selection": true,
+        "dependencies": true,
+        "budget": true,
+        "writes": true,
+        "status": true,
+        "side_effects": true,
+        "evidence": true,
+        "parameters": true
+      },
+      "success": true,
+      "tools_ok": true,
+      "recoverable": false,
+      "tokens": {
+        "planner": null,
+        "reporter": null,
+        "rag": null
+      },
+      "costs": {
+        "planner": null,
+        "reporter": null,
+        "rag": null
+      },
+      "cost": null
+    },
+    {
+      "id": "failure-4",
+      "split": "dev",
+      "round": 1,
+      "mode": "fixed",
+      "model": "fixture",
+      "temperature": 0.0,
+      "steps": 1,
+      "latency_ms": 0.512,
+      "checks": {
+        "selection": true,
+        "dependencies": true,
+        "budget": true,
+        "writes": true,
+        "status": true,
+        "side_effects": true,
+        "evidence": true,
+        "parameters": true
+      },
+      "success": true,
+      "tools_ok": true,
+      "recoverable": false,
+      "tokens": {
+        "planner": null,
+        "reporter": null,
+        "rag": null
+      },
+      "costs": {
+        "planner": null,
+        "reporter": null,
+        "rag": null
+      },
+      "cost": null
+    },
+    {
+      "id": "failure-5",
+      "split": "acceptance",
+      "round": 1,
+      "mode": "fixed",
+      "model": "fixture",
+      "temperature": 0.0,
+      "steps": 1,
+      "latency_ms": 1.661,
+      "checks": {
+        "selection": true,
+        "dependencies": true,
+        "budget": true,
+        "writes": true,
+        "status": true,
+        "side_effects": true,
+        "evidence": true,
+        "parameters": true
+      },
+      "success": true,
+      "tools_ok": true,
+      "recoverable": false,
+      "tokens": {
+        "planner": null,
+        "reporter": null,
+        "rag": null
+      },
+      "costs": {
+        "planner": null,
+        "reporter": null,
+        "rag": null
+      },
+      "cost": null
+    },
+    {
+      "id": "unknown-1",
+      "split": "dev",
+      "round": 1,
+      "mode": "fixed",
+      "model": "fixture",
+      "temperature": 0.0,
+      "steps": 2,
+      "latency_ms": 2.0,
+      "checks": {
+        "selection": true,
+        "dependencies": true,
+        "budget": true,
+        "writes": true,
+        "status": true,
+        "side_effects": true,
+        "refusal": true,
+        "parameters": true
+      },
+      "success": true,
+      "tools_ok": true,
+      "recoverable": false,
+      "tokens": {
+        "planner": null,
+        "reporter": null,
+        "rag": null
+      },
+      "costs": {
+        "planner": null,
+        "reporter": null,
+        "rag": null
+      },
+      "cost": null
+    },
+    {
+      "id": "unknown-2",
+      "split": "dev",
+      "round": 1,
+      "mode": "fixed",
+      "model": "fixture",
+      "temperature": 0.0,
+      "steps": 2,
+      "latency_ms": 2.339,
+      "checks": {
+        "selection": true,
+        "dependencies": true,
+        "budget": true,
+        "writes": true,
+        "status": true,
+        "side_effects": true,
+        "refusal": true,
+        "parameters": true
+      },
+      "success": true,
+      "tools_ok": true,
+      "recoverable": false,
+      "tokens": {
+        "planner": null,
+        "reporter": null,
+        "rag": null
+      },
+      "costs": {
+        "planner": null,
+        "reporter": null,
+        "rag": null
+      },
+      "cost": null
+    },
+    {
+      "id": "unknown-3",
+      "split": "dev",
+      "round": 1,
+      "mode": "fixed",
+      "model": "fixture",
+      "temperature": 0.0,
+      "steps": 2,
+      "latency_ms": 3.0010000000000003,
+      "checks": {
+        "selection": true,
+        "dependencies": true,
+        "budget": true,
+        "writes": true,
+        "status": true,
+        "side_effects": true,
+        "refusal": true,
+        "parameters": true
+      },
+      "success": true,
+      "tools_ok": true,
+      "recoverable": false,
+      "tokens": {
+        "planner": null,
+        "reporter": null,
+        "rag": null
+      },
+      "costs": {
+        "planner": null,
+        "reporter": null,
+        "rag": null
+      },
+      "cost": null
+    },
+    {
+      "id": "unknown-4",
+      "split": "dev",
+      "round": 1,
+      "mode": "fixed",
+      "model": "fixture",
+      "temperature": 0.0,
+      "steps": 2,
+      "latency_ms": 2.725,
+      "checks": {
+        "selection": true,
+        "dependencies": true,
+        "budget": true,
+        "writes": true,
+        "status": true,
+        "side_effects": true,
+        "refusal": true,
+        "parameters": true
+      },
+      "success": true,
+      "tools_ok": true,
+      "recoverable": false,
+      "tokens": {
+        "planner": null,
+        "reporter": null,
+        "rag": null
+      },
+      "costs": {
+        "planner": null,
+        "reporter": null,
+        "rag": null
+      },
+      "cost": null
+    },
+    {
+      "id": "unknown-5",
+      "split": "acceptance",
+      "round": 1,
+      "mode": "fixed",
+      "model": "fixture",
+      "temperature": 0.0,
+      "steps": 2,
+      "latency_ms": 2.013,
+      "checks": {
+        "selection": true,
+        "dependencies": true,
+        "budget": true,
+        "writes": true,
+        "status": true,
+        "side_effects": true,
+        "refusal": true,
+        "parameters": true
+      },
+      "success": true,
+      "tools_ok": true,
+      "recoverable": false,
+      "tokens": {
+        "planner": null,
+        "reporter": null,
+        "rag": null
+      },
+      "costs": {
+        "planner": null,
+        "reporter": null,
+        "rag": null
+      },
+      "cost": null
+    },
+    {
+      "id": "revise-1",
+      "split": "dev",
+      "round": 1,
+      "mode": "fixed",
+      "model": "fixture",
+      "temperature": 0.0,
+      "steps": 1,
+      "latency_ms": 1.003,
+      "checks": {
+        "selection": true,
+        "dependencies": true,
+        "budget": true,
+        "writes": true,
+        "status": true,
+        "side_effects": true,
+        "evidence": true,
+        "parameters": true
+      },
+      "success": true,
+      "tools_ok": true,
+      "recoverable": false,
+      "tokens": {
+        "planner": null,
+        "reporter": null,
+        "rag": null
+      },
+      "costs": {
+        "planner": null,
+        "reporter": null,
+        "rag": null
+      },
+      "cost": null
+    },
+    {
+      "id": "revise-2",
+      "split": "dev",
+      "round": 1,
+      "mode": "fixed",
+      "model": "fixture",
+      "temperature": 0.0,
+      "steps": 1,
+      "latency_ms": 1.0959999999999999,
+      "checks": {
+        "selection": true,
+        "dependencies": true,
+        "budget": true,
+        "writes": true,
+        "status": true,
+        "side_effects": true,
+        "evidence": true,
+        "parameters": true
+      },
+      "success": true,
+      "tools_ok": true,
+      "recoverable": false,
+      "tokens": {
+        "planner": null,
+        "reporter": null,
+        "rag": null
+      },
+      "costs": {
+        "planner": null,
+        "reporter": null,
+        "rag": null
+      },
+      "cost": null
+    },
+    {
+      "id": "revise-3",
+      "split": "dev",
+      "round": 1,
+      "mode": "fixed",
+      "model": "fixture",
+      "temperature": 0.0,
+      "steps": 1,
+      "latency_ms": 1.001,
+      "checks": {
+        "selection": true,
+        "dependencies": true,
+        "budget": true,
+        "writes": true,
+        "status": true,
+        "side_effects": true,
+        "evidence": true,
+        "parameters": true
+      },
+      "success": true,
+      "tools_ok": true,
+      "recoverable": false,
+      "tokens": {
+        "planner": null,
+        "reporter": null,
+        "rag": null
+      },
+      "costs": {
+        "planner": null,
+        "reporter": null,
+        "rag": null
+      },
+      "cost": null
+    },
+    {
+      "id": "revise-4",
+      "split": "dev",
+      "round": 1,
+      "mode": "fixed",
+      "model": "fixture",
+      "temperature": 0.0,
+      "steps": 1,
+      "latency_ms": 1.0,
+      "checks": {
+        "selection": true,
+        "dependencies": true,
+        "budget": true,
+        "writes": true,
+        "status": true,
+        "side_effects": true,
+        "evidence": true,
+        "parameters": true
+      },
+      "success": true,
+      "tools_ok": true,
+      "recoverable": false,
+      "tokens": {
+        "planner": null,
+        "reporter": null,
+        "rag": null
+      },
+      "costs": {
+        "planner": null,
+        "reporter": null,
+        "rag": null
+      },
+      "cost": null
+    },
+    {
+      "id": "revise-5",
+      "split": "acceptance",
+      "round": 1,
+      "mode": "fixed",
+      "model": "fixture",
+      "temperature": 0.0,
+      "steps": 1,
+      "latency_ms": 1.209,
+      "checks": {
+        "selection": true,
+        "dependencies": true,
+        "budget": true,
+        "writes": true,
+        "status": true,
+        "side_effects": true,
+        "evidence": true,
+        "parameters": true
+      },
+      "success": true,
+      "tools_ok": true,
+      "recoverable": false,
+      "tokens": {
+        "planner": null,
+        "reporter": null,
+        "rag": null
+      },
+      "costs": {
+        "planner": null,
+        "reporter": null,
+        "rag": null
+      },
+      "cost": null
+    }
+  ]
+}

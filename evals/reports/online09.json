@@ -1,0 +1,749 @@
+{
+  "tasks": "0f167b98f39b36f2c3fc4786bfbbabfdf0632dc325b25ff3b8142c552458c3e0",
+  "metrics": {
+    "dev": {
+      "n": 24,
+      "success": 0.9583333333333334,
+      "selection": 0.9583333333333334,
+      "parameters": 0.9583333333333334,
+      "recovery": null,
+      "avg_steps": 2.0416666666666665,
+      "p95_ms": 2271.6349999999998,
+      "tokens": {
+        "planner": 16098,
+        "rag": null,
+        "reporter": null
+      },
+      "cost": null
+    },
+    "acceptance": {
+      "n": 6,
+      "success": 1,
+      "selection": 1,
+      "parameters": 1,
+      "recovery": null,
+      "avg_steps": 2.1666666666666665,
+      "p95_ms": 1447.689,
+      "tokens": {
+        "planner": 4042,
+        "rag": null,
+        "reporter": null
+      },
+      "cost": null
+    },
+    "total": {
+      "n": 30,
+      "success": 0.9666666666666667,
+      "selection": 0.9666666666666667,
+      "parameters": 0.9666666666666667,
+      "recovery": null,
+      "avg_steps": 2.066666666666667,
+      "p95_ms": 2271.6349999999998,
+      "tokens": {
+        "planner": 20140,
+        "rag": null,
+        "reporter": null
+      },
+      "cost": null
+    }
+  },
+  "sha256": {
+    "calls.json": "afdf505e57e17703af530781d3d4021f7314d5e03cb3f0bfb9d085b79bcf54eb",
+    "runs.jsonl": "a6e1b0f88477868897429961ab84583b098c2b2e29217cb8c42ec261723d2774",
+    "summary.json": "099189f54a3470eb4dd1aa3f2fcbc919b3c0b44866830db87af16340da78ba8c"
+  },
+  "calls": {
+    "deepseek-flash": 59
+  },
+  "observed": {
+    "planner": 20140,
+    "reporter": 6808
+  },
+  "cases": [
+    {
+      "id": "compare-1",
+      "split": "dev",
+      "success": true,
+      "steps": 4,
+      "latency_ms": 1527.131,
+      "tokens": {
+        "planner": 679,
+        "reporter": 408,
+        "rag": null
+      },
+      "checks": {
+        "selection": true,
+        "dependencies": true,
+        "budget": true,
+        "writes": true,
+        "status": true,
+        "side_effects": true,
+        "evidence": true,
+        "note": true,
+        "calculation": true,
+        "formula": true,
+        "result": true,
+        "parameters": true
+      }
+    },
+    {
+      "id": "compare-2",
+      "split": "dev",
+      "success": true,
+      "steps": 4,
+      "latency_ms": 1627.273,
+      "tokens": {
+        "planner": 675,
+        "reporter": 404,
+        "rag": null
+      },
+      "checks": {
+        "selection": true,
+        "dependencies": true,
+        "budget": true,
+        "writes": true,
+        "status": true,
+        "side_effects": true,
+        "evidence": true,
+        "note": true,
+        "calculation": true,
+        "formula": true,
+        "result": true,
+        "parameters": true
+      }
+    },
+    {
+      "id": "compare-3",
+      "split": "dev",
+      "success": true,
+      "steps": 4,
+      "latency_ms": 1273.103,
+      "tokens": {
+        "planner": 676,
+        "reporter": 390,
+        "rag": null
+      },
+      "checks": {
+        "selection": true,
+        "dependencies": true,
+        "budget": true,
+        "writes": true,
+        "status": true,
+        "side_effects": true,
+        "evidence": true,
+        "note": true,
+        "calculation": true,
+        "formula": true,
+        "result": true,
+        "parameters": true
+      }
+    },
+    {
+      "id": "compare-4",
+      "split": "dev",
+      "success": false,
+      "steps": 2,
+      "latency_ms": 1115.9589999999998,
+      "tokens": {
+        "planner": 668,
+        "reporter": null,
+        "rag": null
+      },
+      "checks": {
+        "selection": false,
+        "dependencies": false,
+        "budget": true,
+        "writes": false,
+        "status": false,
+        "side_effects": true,
+        "evidence": false,
+        "note": false,
+        "calculation": false,
+        "formula": false,
+        "result": false,
+        "parameters": false
+      }
+    },
+    {
+      "id": "compare-5",
+      "split": "acceptance",
+      "success": true,
+      "steps": 4,
+      "latency_ms": 1447.689,
+      "tokens": {
+        "planner": 678,
+        "reporter": 412,
+        "rag": null
+      },
+      "checks": {
+        "selection": true,
+        "dependencies": true,
+        "budget": true,
+        "writes": true,
+        "status": true,
+        "side_effects": true,
+        "evidence": true,
+        "note": true,
+        "calculation": true,
+        "formula": true,
+        "result": true,
+        "parameters": true
+      }
+    },
+    {
+      "id": "failure-1",
+      "split": "dev",
+      "success": true,
+      "steps": 1,
+      "latency_ms": 1768.0849999999998,
+      "tokens": {
+        "planner": 496,
+        "reporter": 235,
+        "rag": null
+      },
+      "checks": {
+        "selection": true,
+        "dependencies": true,
+        "budget": true,
+        "writes": true,
+        "status": true,
+        "side_effects": true,
+        "evidence": true,
+        "parameters": true
+      }
+    },
+    {
+      "id": "failure-2",
+      "split": "dev",
+      "success": true,
+      "steps": 1,
+      "latency_ms": 825.26,
+      "tokens": {
+        "planner": 504,
+        "reporter": 235,
+        "rag": null
+      },
+      "checks": {
+        "selection": true,
+        "dependencies": true,
+        "budget": true,
+        "writes": true,
+        "status": true,
+        "side_effects": true,
+        "evidence": true,
+        "parameters": true
+      }
+    },
+    {
+      "id": "failure-3",
+      "split": "dev",
+      "success": true,
+      "steps": 1,
+      "latency_ms": 1145.494,
+      "tokens": {
+        "planner": 497,
+        "reporter": 235,
+        "rag": null
+      },
+      "checks": {
+        "selection": true,
+        "dependencies": true,
+        "budget": true,
+        "writes": true,
+        "status": true,
+        "side_effects": true,
+        "evidence": true,
+        "parameters": true
+      }
+    },
+    {
+      "id": "failure-4",
+      "split": "dev",
+      "success": true,
+      "steps": 1,
+      "latency_ms": 982.2220000000001,
+      "tokens": {
+        "planner": 501,
+        "reporter": 231,
+        "rag": null
+      },
+      "checks": {
+        "selection": true,
+        "dependencies": true,
+        "budget": true,
+        "writes": true,
+        "status": true,
+        "side_effects": true,
+        "evidence": true,
+        "parameters": true
+      }
+    },
+    {
+      "id": "failure-5",
+      "split": "acceptance",
+      "success": true,
+      "steps": 1,
+      "latency_ms": 1007.6449999999999,
+      "tokens": {
+        "planner": 500,
+        "reporter": 235,
+        "rag": null
+      },
+      "checks": {
+        "selection": true,
+        "dependencies": true,
+        "budget": true,
+        "writes": true,
+        "status": true,
+        "side_effects": true,
+        "evidence": true,
+        "parameters": true
+      }
+    },
+    {
+      "id": "multi-1",
+      "split": "dev",
+      "success": true,
+      "steps": 3,
+      "latency_ms": 1175.729,
+      "tokens": {
+        "planner": 618,
+        "reporter": 246,
+        "rag": null
+      },
+      "checks": {
+        "selection": true,
+        "dependencies": true,
+        "budget": true,
+        "writes": true,
+        "status": true,
+        "side_effects": true,
+        "evidence": true,
+        "note": true,
+        "parameters": true
+      }
+    },
+    {
+      "id": "multi-2",
+      "split": "dev",
+      "success": true,
+      "steps": 3,
+      "latency_ms": 2013.528,
+      "tokens": {
+        "planner": 607,
+        "reporter": 246,
+        "rag": null
+      },
+      "checks": {
+        "selection": true,
+        "dependencies": true,
+        "budget": true,
+        "writes": true,
+        "status": true,
+        "side_effects": true,
+        "evidence": true,
+        "note": true,
+        "parameters": true
+      }
+    },
+    {
+      "id": "multi-3",
+      "split": "dev",
+      "success": true,
+      "steps": 3,
+      "latency_ms": 1473.1129999999998,
+      "tokens": {
+        "planner": 610,
+        "reporter": 246,
+        "rag": null
+      },
+      "checks": {
+        "selection": true,
+        "dependencies": true,
+        "budget": true,
+        "writes": true,
+        "status": true,
+        "side_effects": true,
+        "evidence": true,
+        "note": true,
+        "parameters": true
+      }
+    },
+    {
+      "id": "multi-4",
+      "split": "dev",
+      "success": true,
+      "steps": 3,
+      "latency_ms": 1219.725,
+      "tokens": {
+        "planner": 600,
+        "reporter": 242,
+        "rag": null
+      },
+      "checks": {
+        "selection": true,
+        "dependencies": true,
+        "budget": true,
+        "writes": true,
+        "status": true,
+        "side_effects": true,
+        "evidence": true,
+        "note": true,
+        "parameters": true
+      }
+    },
+    {
+      "id": "multi-5",
+      "split": "acceptance",
+      "success": true,
+      "steps": 3,
+      "latency_ms": 1132.457,
+      "tokens": {
+        "planner": 610,
+        "reporter": 246,
+        "rag": null
+      },
+      "checks": {
+        "selection": true,
+        "dependencies": true,
+        "budget": true,
+        "writes": true,
+        "status": true,
+        "side_effects": true,
+        "evidence": true,
+        "note": true,
+        "parameters": true
+      }
+    },
+    {
+      "id": "revise-1",
+      "split": "dev",
+      "success": true,
+      "steps": 2,
+      "latency_ms": 1042.5420000000001,
+      "tokens": {
+        "planner": 566,
+        "reporter": 340,
+        "rag": null
+      },
+      "checks": {
+        "selection": true,
+        "dependencies": true,
+        "budget": true,
+        "writes": true,
+        "status": true,
+        "side_effects": true,
+        "evidence": true,
+        "parameters": true
+      }
+    },
+    {
+      "id": "revise-2",
+      "split": "dev",
+      "success": true,
+      "steps": 1,
+      "latency_ms": 1058.667,
+      "tokens": {
+        "planner": 522,
+        "reporter": 247,
+        "rag": null
+      },
+      "checks": {
+        "selection": true,
+        "dependencies": true,
+        "budget": true,
+        "writes": true,
+        "status": true,
+        "side_effects": true,
+        "evidence": true,
+        "parameters": true
+      }
+    },
+    {
+      "id": "revise-3",
+      "split": "dev",
+      "success": true,
+      "steps": 2,
+      "latency_ms": 1333.418,
+      "tokens": {
+        "planner": 568,
+        "reporter": 345,
+        "rag": null
+      },
+      "checks": {
+        "selection": true,
+        "dependencies": true,
+        "budget": true,
+        "writes": true,
+        "status": true,
+        "side_effects": true,
+        "evidence": true,
+        "parameters": true
+      }
+    },
+    {
+      "id": "revise-4",
+      "split": "dev",
+      "success": true,
+      "steps": 2,
+      "latency_ms": 1201.293,
+      "tokens": {
+        "planner": 565,
+        "reporter": 339,
+        "rag": null
+      },
+      "checks": {
+        "selection": true,
+        "dependencies": true,
+        "budget": true,
+        "writes": true,
+        "status": true,
+        "side_effects": true,
+        "evidence": true,
+        "parameters": true
+      }
+    },
+    {
+      "id": "revise-5",
+      "split": "acceptance",
+      "success": true,
+      "steps": 2,
+      "latency_ms": 1108.122,
+      "tokens": {
+        "planner": 569,
+        "reporter": 345,
+        "rag": null
+      },
+      "checks": {
+        "selection": true,
+        "dependencies": true,
+        "budget": true,
+        "writes": true,
+        "status": true,
+        "side_effects": true,
+        "evidence": true,
+        "parameters": true
+      }
+    },
+    {
+      "id": "single-1",
+      "split": "dev",
+      "success": true,
+      "steps": 1,
+      "latency_ms": 3490.9880000000003,
+      "tokens": {
+        "planner": 502,
+        "reporter": 237,
+        "rag": null
+      },
+      "checks": {
+        "selection": true,
+        "dependencies": true,
+        "budget": true,
+        "writes": true,
+        "status": true,
+        "side_effects": true,
+        "evidence": true,
+        "parameters": true
+      }
+    },
+    {
+      "id": "single-2",
+      "split": "dev",
+      "success": true,
+      "steps": 1,
+      "latency_ms": 1382.141,
+      "tokens": {
+        "planner": 510,
+        "reporter": 237,
+        "rag": null
+      },
+      "checks": {
+        "selection": true,
+        "dependencies": true,
+        "budget": true,
+        "writes": true,
+        "status": true,
+        "side_effects": true,
+        "evidence": true,
+        "parameters": true
+      }
+    },
+    {
+      "id": "single-3",
+      "split": "dev",
+      "success": true,
+      "steps": 1,
+      "latency_ms": 957.6360000000001,
+      "tokens": {
+        "planner": 505,
+        "reporter": 237,
+        "rag": null
+      },
+      "checks": {
+        "selection": true,
+        "dependencies": true,
+        "budget": true,
+        "writes": true,
+        "status": true,
+        "side_effects": true,
+        "evidence": true,
+        "parameters": true
+      }
+    },
+    {
+      "id": "single-4",
+      "split": "dev",
+      "success": true,
+      "steps": 1,
+      "latency_ms": 979.936,
+      "tokens": {
+        "planner": 505,
+        "reporter": 233,
+        "rag": null
+      },
+      "checks": {
+        "selection": true,
+        "dependencies": true,
+        "budget": true,
+        "writes": true,
+        "status": true,
+        "side_effects": true,
+        "evidence": true,
+        "parameters": true
+      }
+    },
+    {
+      "id": "single-5",
+      "split": "acceptance",
+      "success": true,
+      "steps": 1,
+      "latency_ms": 957.964,
+      "tokens": {
+        "planner": 505,
+        "reporter": 237,
+        "rag": null
+      },
+      "checks": {
+        "selection": true,
+        "dependencies": true,
+        "budget": true,
+        "writes": true,
+        "status": true,
+        "side_effects": true,
+        "evidence": true,
+        "parameters": true
+      }
+    },
+    {
+      "id": "unknown-1",
+      "split": "dev",
+      "success": true,
+      "steps": 2,
+      "latency_ms": 976.666,
+      "tokens": {
+        "planner": 1185,
+        "reporter": null,
+        "rag": null
+      },
+      "checks": {
+        "selection": true,
+        "dependencies": true,
+        "budget": true,
+        "writes": true,
+        "status": true,
+        "side_effects": true,
+        "refusal": true,
+        "parameters": true
+      }
+    },
+    {
+      "id": "unknown-2",
+      "split": "dev",
+      "success": true,
+      "steps": 2,
+      "latency_ms": 2271.6349999999998,
+      "tokens": {
+        "planner": 1183,
+        "reporter": null,
+        "rag": null
+      },
+      "checks": {
+        "selection": true,
+        "dependencies": true,
+        "budget": true,
+        "writes": true,
+        "status": true,
+        "side_effects": true,
+        "refusal": true,
+        "parameters": true
+      }
+    },
+    {
+      "id": "unknown-3",
+      "split": "dev",
+      "success": true,
+      "steps": 2,
+      "latency_ms": 1222.949,
+      "tokens": {
+        "planner": 1184,
+        "reporter": null,
+        "rag": null
+      },
+      "checks": {
+        "selection": true,
+        "dependencies": true,
+        "budget": true,
+        "writes": true,
+        "status": true,
+        "side_effects": true,
+        "refusal": true,
+        "parameters": true
+      }
+    },
+    {
+      "id": "unknown-4",
+      "split": "dev",
+      "success": true,
+      "steps": 2,
+      "latency_ms": 995.915,
+      "tokens": {
+        "planner": 1172,
+        "reporter": null,
+        "rag": null
+      },
+      "checks": {
+        "selection": true,
+        "dependencies": true,
+        "budget": true,
+        "writes": true,
+        "status": true,
+        "side_effects": true,
+        "refusal": true,
+        "parameters": true
+      }
+    },
+    {
+      "id": "unknown-5",
+      "split": "acceptance",
+      "success": true,
+      "steps": 2,
+      "latency_ms": 863.638,
+      "tokens": {
+        "planner": 1180,
+        "reporter": null,
+        "rag": null
+      },
+      "checks": {
+        "selection": true,
+        "dependencies": true,
+        "budget": true,
+        "writes": true,
+        "status": true,
+        "side_effects": true,
+        "refusal": true,
+        "parameters": true
+      }
+    }
+  ]
+}

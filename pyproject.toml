@@ -1,0 +1,22 @@
+[project]
+name = "evidence-research-agent"
+version = "0.1.0"
+description = "Controlled research orchestration over EvidenceLab"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi==0.141.1",
+    "httpx==0.28.1",
+    "openai==3.10.0",
+    "pydantic==2.13.5",
+    "pydantic-settings==2.15.0",
+    "python-dotenv==1.2.3",
+    "uvicorn[standard]==0.53.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest==9.1.1"]
+
+[tool.pytest.ini_options]
+addopts = "-q -p no:cacheprovider"
+pythonpath = ["."]
+testpaths = ["tests"]
